@@ -1,4 +1,4 @@
-# Plaid Check — Consumer Report Sample App
+   # Plaid Check — Consumer Report Sample App
 
 A sample loan application demonstrating Plaid's [Check Consumer Report (CRA)](https://plaid.com/docs/check/) products:
 
